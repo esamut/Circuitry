@@ -1,0 +1,16 @@
+name = "Circuitry"
+defaultTargets = ["Circuitry"]
+
+[[require]]
+name = "proofwidgets"
+git = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "b73b2425e20b658d63cd5ae2ed30be6348834470"
+
+[[lean_lib]]
+name = "Circuitry"
+
+# A worked application of the Circuitry library to one paper (see
+# Paper/Addition.lean), kept out of `import Circuitry`'s default closure
+# and out of `defaultTargets` -- build it explicitly with `lake build Paper`.
+[[lean_lib]]
+name = "Paper"
